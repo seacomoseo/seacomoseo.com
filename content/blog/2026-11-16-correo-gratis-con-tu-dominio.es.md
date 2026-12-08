@@ -91,7 +91,7 @@ Cómo crearla: entra en tu cuenta de Google (`myaccount.google.com`) y, en el bu
 
 Google avisa en esa página de que son «menos seguras» que el inicio de sesión de Google. Por eso conviene crear una **solo para este uso**, no compartirla y, si cambias a una app que no la necesite, **revocarla**.
 
-Enlace directo: [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords) (confirmado por Loren desde Android).
+Enlace directo: [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords).
 
 ## Leer y contestar: configura tu app
 
